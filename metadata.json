@@ -1,0 +1,7 @@
+{
+  "name": "Ver 1 - PokaLingo",
+  "description": "A gamified English learning app for Vietnamese speakers with AI-powered explanations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
